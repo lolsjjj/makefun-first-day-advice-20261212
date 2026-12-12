@@ -1,0 +1,1 @@
+Read before you rewrite: half of what's 'broken' is load-bearing, and nobody left a note saying why.
